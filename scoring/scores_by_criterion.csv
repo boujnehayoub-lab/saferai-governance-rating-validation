@@ -1,0 +1,25 @@
+id,criterion,saferai_v3_0,my_v3_0,my_v3_1
+4.1.1,Risk owners defined for every key risk,0,0,10
+4.1.2,Management-level risk committee that meets regularly,0,10,10
+4.1.3,Defined go/no-go decision protocols,50,50,50
+4.1.4,Defined incident escalation procedures,0,25,50
+4.2.1,Executive risk officer with sufficient resources,0,0,0
+4.2.2,Committee advising management on risk decisions,10,10,10
+4.2.3,System for tracking and monitoring risks,50,50,50
+4.2.4,Designated people who can advise and challenge management,0,10,10
+4.2.5,Risk data aggregated and reported to senior management and Board,25,10,10
+4.2.6,Central risk function,0,0,10
+4.3.1,Internal audit function involved in AI governance,10,10,10
+4.3.2,External auditors involved,10,25,25
+4.4.1,Board committee overseeing risk decisions,0,25,25
+4.4.2,Other governing bodies outside the Board providing oversight,10,0,0
+4.5.1,Strong tone from the top,10,50,50
+4.5.2,Strong risk culture,25,50,75
+4.5.3,Strong speak-up culture,0,10,10
+4.6.1,Reports externally on its risks,25,10,10
+4.6.2,Reports externally on its governance structure,10,10,50
+4.6.3,Shares information with industry peers and government bodies,50,25,25
+CoP-1,"Framework reviewed at least yearly, with an adherence check and a versioned changelog",,90,75
+CoP-2,"Resources allocated to all risk roles, overseen by the management body",,0,0
+CoP-3,Serious incidents documented and reported to authorities within fixed deadlines,,10,50
+CoP-4,Incentives and independence that discourage excessive risk-taking,,0,0

@@ -1,0 +1,173 @@
+{
+ "document_version": "Version 3.0, September 22, 2025",
+ "scores": [
+  {
+   "id": "4.1.1",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "The framework identifies key risk domains but does not designate individual risk owners or executives ultimately accountable for each risk."
+  },
+  {
+   "id": "4.1.2",
+   "score": 10,
+   "evidence_quote": "external deployments of a model take place only after the appropriate governance function determines the safety case regarding each CCL the model has reached to be adequate.",
+   "source": "Section 2.1.2, page 9",
+   "rationale": "A governance function has structured risk decision-making responsibilities, but its identity, management-level composition and meeting frequency are unspecified."
+  },
+  {
+   "id": "4.1.3",
+   "score": 75,
+   "evidence_quote": "external deployments of a model take place only after the appropriate governance function determines the safety case regarding each CCL the model has reached to be adequate.",
+   "source": "Section 2.1.2, page 9",
+   "rationale": "The framework establishes structured risk acceptance criteria, safety case requirements and pre-deployment approval procedures for misuse and ML R&D risks. However, decision-making authority remains unspecified, security requirements allow exceptions, and misalignment risks lack explicit acceptance criteria."
+  },
+  {
+   "id": "4.1.4",
+   "score": 10,
+   "evidence_quote": "Developing and improving a suite of safeguards targeting the capability, which may include measures such as limiting affordances, monitoring and escalation, auditing, and alignment training, in addition to measures for preventing large scale misuse.",
+   "source": "Section 3.1.2, page 12",
+   "rationale": "Escalation is acknowledged as a potential safeguard, but there are no defined incident escalation procedures, responsibilities, response timelines or coordinated harm containment requirements."
+  },
+  {
+   "id": "4.2.1",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "No executive risk officer or equivalent management position responsible for overseeing the risk management process is identified, and no supporting resources are specified."
+  },
+  {
+   "id": "4.2.2",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "The framework does not establish a risk advisory committee that provides expert advice to management. The referenced governance function has review and approval responsibilities rather than an explicitly defined advisory mandate."
+  },
+  {
+   "id": "4.2.3",
+   "score": 75,
+   "evidence_quote": "Our approach to model evaluations and risk assessments described above means we can proactively monitor a model’s capabilities throughout the entire lifecycle of the model and ensure that any severe risk is properly identified and mitigated.",
+   "source": "Section 1.3, page 5",
+   "rationale": "The framework establishes lifecycle monitoring, automated benchmarks, early warning evaluations, alert thresholds, reassessments and post-market monitoring. However, it does not specify a centralized risk register, dashboard or equivalent consolidated risk tracking system."
+  },
+  {
+   "id": "4.2.4",
+   "score": 10,
+   "evidence_quote": "When a model reaches an alert threshold for a CCL, we will assess the proximity of the model to the CCL and analyze the risk posed, involving internal and external experts as needed.",
+   "source": "Section 1.4, page 6",
+   "rationale": "Internal and external experts may contribute to risk assessments, but they are not formally designated as independent advisers with authority to challenge management decisions."
+  },
+  {
+   "id": "4.2.5",
+   "score": 10,
+   "evidence_quote": "The updated version and framework assessment will be reviewed by the appropriate corporate governance bodies.",
+   "source": "Section 5.1, page 16",
+   "rationale": "Framework assessments are subject to corporate governance review, and material safety case updates are submitted for review. However, the document does not identify senior management or the Board as recipients, specify aggregated risk reporting formats or establish a regular risk reporting schedule."
+  },
+  {
+   "id": "4.2.6",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "The framework does not identify a central risk management team responsible for coordinating risk management processes across the organization."
+  },
+  {
+   "id": "4.3.1",
+   "score": 10,
+   "evidence_quote": "Developing and improving a suite of safeguards targeting the capability, which may include measures such as limiting affordances, monitoring and escalation, auditing, and alignment training, in addition to measures for preventing large scale misuse.",
+   "source": "Section 3.1.2, page 12",
+   "rationale": "Auditing is mentioned as a possible safeguard, but no independent internal audit function, assurance mandate or authority to examine framework adherence is established."
+  },
+  {
+   "id": "4.3.2",
+   "score": 10,
+   "evidence_quote": "We conduct further analysis, including reviewing model independent information, external evaluations, and post-market monitoring as appropriate.",
+   "source": "Section 1.3, page 5",
+   "rationale": "External evaluations are acknowledged as potential inputs to risk assessments, but the framework does not establish independent external audits of risks, controls or framework adherence, nor guarantee auditor access."
+  },
+  {
+   "id": "4.4.1",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "No Board or Board-level risk or audit committee is explicitly identified. References to appropriate corporate governance bodies do not establish Board-level oversight."
+  },
+  {
+   "id": "4.4.2",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "The framework does not identify a trust, independent council or other governing body outside the Board with a defined oversight mandate."
+  },
+  {
+   "id": "4.5.1",
+   "score": 50,
+   "evidence_quote": "With iteration on safeguards and safety cases, we believe that we are able to make informed decisions about the level of risk via a CCL before a model is released, and reliably prevent models posing unacceptable levels of risk from being deployed.",
+   "source": "Section 2.1.2, page 9",
+   "rationale": "The framework communicates an organizational commitment to preventing unacceptable risks through structured assessments, mitigations and deployment reviews. However, it lacks explicit senior leadership endorsement, and several commitments are qualified by discretion, proportionality or industry-wide adoption considerations."
+  },
+  {
+   "id": "4.5.2",
+   "score": 25,
+   "evidence_quote": "The Frontier Safety Framework will be updated at least once a year—more frequently if we have reasonable grounds to believe the adequacy of the Framework or our adherence to it has been materially undermined.",
+   "source": "Section 5.1, page 16",
+   "rationale": "Regular framework updates, adherence assessments and iterative improvement support a risk-aware organizational culture. However, there are no commitments to employee risk training, drills, organization-wide risk awareness or other explicit risk culture initiatives."
+  },
+  {
+   "id": "4.5.3",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "The framework contains no whistleblowing procedures, protected reporting channels, anti-retaliation commitments or explicit encouragement for employees to report non-compliance."
+  },
+  {
+   "id": "4.6.1",
+   "score": 50,
+   "evidence_quote": "If we assess that a model has reached a CCL that poses an unmitigated and material risk to overall public safety, we aim to share relevant information with appropriate government authorities where it will facilitate safety of frontier AI.",
+   "source": "Section 5.2, page 16",
+   "rationale": "The framework describes external risk disclosures covering model information, evaluation results and mitigation plans. However, disclosures are conditional and discretionary, and there is no firm commitment to regular public reporting of model-specific risks."
+  },
+  {
+   "id": "4.6.2",
+   "score": 10,
+   "evidence_quote": "Material updates to a safety case will be submitted to the appropriate governance function for review.",
+   "source": "Section 2.1.2, page 9",
+   "rationale": "The published framework provides limited information about governance review and approval responsibilities. It does not identify the relevant governance bodies, describe their composition or explain their relationships and reporting lines."
+  },
+  {
+   "id": "4.6.3",
+   "score": 50,
+   "evidence_quote": "If we assess that a model has reached a CCL that poses an unmitigated and material risk to overall public safety, we aim to share relevant information with appropriate government authorities where it will facilitate safety of frontier AI.",
+   "source": "Section 5.2, page 16",
+   "rationale": "The document identifies government authorities as potential recipients and specifies categories of information that may be shared, including model characteristics, evaluation results and mitigation plans. Sharing with other external organizations remains discretionary, with no firm industry-peer information-sharing obligations."
+  },
+  {
+   "id": "CoP-1",
+   "score": 75,
+   "evidence_quote": "The Frontier Safety Framework will be updated at least once a year—more frequently if we have reasonable grounds to believe the adequacy of the Framework or our adherence to it has been materially undermined.",
+   "source": "Sections 5.1 and 5.3, page 16",
+   "rationale": "The framework firmly commits to annual and trigger-based updates, explicitly requires an adherence assessment and provides a dated list of previous versions. However, it does not provide a substantive changelog describing revisions or explicitly commit to publishing one with each update."
+  },
+  {
+   "id": "CoP-2",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "There are no explicit commitments to allocating staff, budget, information or computational resources to risk management personnel, nor management-body oversight of such allocations."
+  },
+  {
+   "id": "CoP-3",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "Although the framework discusses post-market monitoring and conditional government disclosures concerning unmitigated model risks, it does not establish serious incident documentation, root cause analysis or incident reporting deadlines."
+  },
+  {
+   "id": "CoP-4",
+   "score": 0,
+   "evidence_quote": "",
+   "source": "",
+   "rationale": "The framework does not describe compensation arrangements, performance incentives, organizational independence or conflict-of-interest protections intended to prevent excessive risk-taking or undue pressure on risk management personnel."
+  }
+ ]
+}

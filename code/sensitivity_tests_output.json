@@ -1,0 +1,494 @@
+{
+ "saferai": {
+  "base": {
+   "dm_score": 11.5,
+   "dm_rank": 10,
+   "spearman_vs_base": 1.0,
+   "top3": [
+    "Anthropic",
+    "G42",
+    "OpenAI"
+   ],
+   "moved2plus": []
+  },
+  "equal_area": {
+   "dm_score": 13.6,
+   "dm_rank": 10,
+   "spearman_vs_base": 0.99,
+   "top3": [
+    "Anthropic",
+    "G42",
+    "OpenAI"
+   ],
+   "moved2plus": []
+  },
+  "equal_criterion": {
+   "dm_score": 14.2,
+   "dm_rank": 10,
+   "spearman_vs_base": 0.97,
+   "top3": [
+    "Anthropic",
+    "G42",
+    "OpenAI"
+   ],
+   "moved2plus": [
+    "Naver"
+   ]
+  },
+  "zero_as_unknown": {
+   "dm_score": 25.3,
+   "dm_rank": 9,
+   "spearman_vs_base": 0.93,
+   "top3": [
+    "G42",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "moved2plus": [
+    "Anthropic",
+    "Microsoft"
+   ]
+  },
+  "weakest_area": {
+   "dm_score": 5.0,
+   "dm_rank": 3,
+   "spearman_vs_base": 0.43,
+   "top3": [
+    "Anthropic",
+    "OpenAI",
+    "Google DeepMind"
+   ],
+   "moved2plus": [
+    "G42",
+    "Google DeepMind",
+    "Amazon",
+    "xAI",
+    "NVIDIA",
+    "Magic"
+   ]
+  },
+  "geometric": {
+   "dm_score": 10.6,
+   "dm_rank": 7,
+   "spearman_vs_base": 0.83,
+   "top3": [
+    "Anthropic",
+    "OpenAI",
+    "G42"
+   ],
+   "moved2plus": [
+    "Meta",
+    "Google DeepMind",
+    "xAI",
+    "NVIDIA",
+    "Magic",
+    "Naver"
+   ]
+  },
+  "monte_carlo": {
+   "dm_rank_min": 5,
+   "dm_rank_p5": 8,
+   "dm_rank_median": 10,
+   "dm_rank_p95": 11,
+   "dm_rank_max": 11,
+   "anthropic_first_share": 0.93,
+   "spearman_median": 0.94,
+   "spearman_p5": 0.83,
+   "rank_range_by_company": {
+    "Anthropic": [
+     1,
+     2
+    ],
+    "OpenAI": [
+     1,
+     7
+    ],
+    "G42": [
+     1,
+     7
+    ],
+    "Meta": [
+     5,
+     12
+    ],
+    "Google DeepMind": [
+     5,
+     11
+    ],
+    "Microsoft": [
+     3,
+     9
+    ],
+    "Amazon": [
+     3,
+     10
+    ],
+    "xAI": [
+     2,
+     12
+    ],
+    "NVIDIA": [
+     3,
+     12
+    ],
+    "Magic": [
+     6,
+     12
+    ],
+    "Naver": [
+     3,
+     12
+    ],
+    "Cohere": [
+     6,
+     12
+    ]
+   }
+  },
+  "zeros": {
+   "Anthropic": 2,
+   "OpenAI": 5,
+   "G42": 6,
+   "Meta": 7,
+   "Google DeepMind": 8,
+   "Microsoft": 6,
+   "Amazon": 8,
+   "xAI": 8,
+   "NVIDIA": 6,
+   "Magic": 9,
+   "Naver": 9,
+   "Cohere": 10
+  },
+  "base_rank": {
+   "Anthropic": 1,
+   "OpenAI": 3,
+   "G42": 2,
+   "Meta": 9,
+   "Google DeepMind": 10,
+   "Microsoft": 4,
+   "Amazon": 6,
+   "xAI": 8,
+   "NVIDIA": 5,
+   "Magic": 11,
+   "Naver": 7,
+   "Cohere": 12
+  },
+  "base_scores": {
+   "Anthropic": 48.7,
+   "OpenAI": 35.2,
+   "G42": 38.2,
+   "Meta": 14.7,
+   "Google DeepMind": 11.5,
+   "Microsoft": 25.0,
+   "Amazon": 21.3,
+   "xAI": 15.8,
+   "NVIDIA": 23.4,
+   "Magic": 9.9,
+   "Naver": 17.9,
+   "Cohere": 7.0
+  },
+  "unk_scores": {
+   "Anthropic": 53.9,
+   "OpenAI": 56.3,
+   "G42": 59.4,
+   "Meta": 23.0,
+   "Google DeepMind": 25.3,
+   "Microsoft": 37.8,
+   "Amazon": 40.5,
+   "xAI": 27.2,
+   "NVIDIA": 47.5,
+   "Magic": 18.6,
+   "Naver": 40.1,
+   "Cohere": 16.8
+  },
+  "unk_rank": {
+   "Anthropic": 3,
+   "OpenAI": 2,
+   "G42": 1,
+   "Meta": 10,
+   "Google DeepMind": 9,
+   "Microsoft": 7,
+   "Amazon": 5,
+   "xAI": 8,
+   "NVIDIA": 4,
+   "Magic": 11,
+   "Naver": 6,
+   "Cohere": 12
+  },
+  "zero_areas": {
+   "Anthropic": [],
+   "OpenAI": [],
+   "G42": [
+    "4.4"
+   ],
+   "Meta": [
+    "4.4"
+   ],
+   "Google DeepMind": [],
+   "Microsoft": [],
+   "Amazon": [
+    "4.4"
+   ],
+   "xAI": [
+    "4.4"
+   ],
+   "NVIDIA": [
+    "4.3",
+    "4.4"
+   ],
+   "Magic": [],
+   "Naver": [],
+   "Cohere": [
+    "4.4"
+   ]
+  }
+ },
+ "mine": {
+  "base": {
+   "dm_score": 18.4,
+   "dm_rank": 7,
+   "spearman_vs_base": 1.0,
+   "top3": [
+    "Anthropic",
+    "G42",
+    "OpenAI"
+   ],
+   "moved2plus": []
+  },
+  "equal_area": {
+   "dm_score": 19.4,
+   "dm_rank": 8,
+   "spearman_vs_base": 0.97,
+   "top3": [
+    "Anthropic",
+    "G42",
+    "OpenAI"
+   ],
+   "moved2plus": [
+    "xAI"
+   ]
+  },
+  "equal_criterion": {
+   "dm_score": 19.0,
+   "dm_rank": 8,
+   "spearman_vs_base": 0.96,
+   "top3": [
+    "Anthropic",
+    "G42",
+    "OpenAI"
+   ],
+   "moved2plus": [
+    "xAI",
+    "Naver"
+   ]
+  },
+  "zero_as_unknown": {
+   "dm_score": 24.0,
+   "dm_rank": 9,
+   "spearman_vs_base": 0.91,
+   "top3": [
+    "G42",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "moved2plus": [
+    "Anthropic",
+    "Google DeepMind",
+    "Microsoft",
+    "Naver"
+   ]
+  },
+  "weakest_area": {
+   "dm_score": 12.5,
+   "dm_rank": 3,
+   "spearman_vs_base": 0.54,
+   "top3": [
+    "Anthropic",
+    "OpenAI",
+    "Google DeepMind"
+   ],
+   "moved2plus": [
+    "G42",
+    "Meta",
+    "Google DeepMind",
+    "Amazon",
+    "NVIDIA",
+    "Magic",
+    "Naver"
+   ]
+  },
+  "geometric": {
+   "dm_score": 17.4,
+   "dm_rank": 5,
+   "spearman_vs_base": 0.87,
+   "top3": [
+    "Anthropic",
+    "OpenAI",
+    "G42"
+   ],
+   "moved2plus": [
+    "Google DeepMind",
+    "NVIDIA",
+    "Magic",
+    "Naver"
+   ]
+  },
+  "monte_carlo": {
+   "dm_rank_min": 4,
+   "dm_rank_p5": 6,
+   "dm_rank_median": 8,
+   "dm_rank_p95": 10,
+   "dm_rank_max": 12,
+   "anthropic_first_share": 0.94,
+   "spearman_median": 0.92,
+   "spearman_p5": 0.8,
+   "rank_range_by_company": {
+    "Anthropic": [
+     1,
+     2
+    ],
+    "OpenAI": [
+     1,
+     8
+    ],
+    "G42": [
+     1,
+     6
+    ],
+    "Meta": [
+     5,
+     12
+    ],
+    "Google DeepMind": [
+     4,
+     12
+    ],
+    "Microsoft": [
+     3,
+     8
+    ],
+    "Amazon": [
+     3,
+     10
+    ],
+    "xAI": [
+     2,
+     12
+    ],
+    "NVIDIA": [
+     3,
+     12
+    ],
+    "Magic": [
+     7,
+     12
+    ],
+    "Naver": [
+     3,
+     12
+    ],
+    "Cohere": [
+     7,
+     12
+    ]
+   }
+  },
+  "zeros": {
+   "Anthropic": 2,
+   "OpenAI": 5,
+   "G42": 6,
+   "Meta": 7,
+   "Google DeepMind": 4,
+   "Microsoft": 6,
+   "Amazon": 8,
+   "xAI": 8,
+   "NVIDIA": 6,
+   "Magic": 9,
+   "Naver": 9,
+   "Cohere": 10
+  },
+  "base_rank": {
+   "Anthropic": 1,
+   "OpenAI": 3,
+   "G42": 2,
+   "Meta": 10,
+   "Google DeepMind": 7,
+   "Microsoft": 4,
+   "Amazon": 6,
+   "xAI": 9,
+   "NVIDIA": 5,
+   "Magic": 11,
+   "Naver": 8,
+   "Cohere": 12
+  },
+  "base_scores": {
+   "Anthropic": 48.7,
+   "OpenAI": 35.2,
+   "G42": 38.2,
+   "Meta": 14.7,
+   "Google DeepMind": 18.4,
+   "Microsoft": 25.0,
+   "Amazon": 21.3,
+   "xAI": 15.8,
+   "NVIDIA": 23.4,
+   "Magic": 9.9,
+   "Naver": 17.9,
+   "Cohere": 7.0
+  },
+  "unk_scores": {
+   "Anthropic": 53.9,
+   "OpenAI": 56.3,
+   "G42": 59.4,
+   "Meta": 23.0,
+   "Google DeepMind": 24.0,
+   "Microsoft": 37.8,
+   "Amazon": 40.5,
+   "xAI": 27.2,
+   "NVIDIA": 47.5,
+   "Magic": 18.6,
+   "Naver": 40.1,
+   "Cohere": 16.8
+  },
+  "unk_rank": {
+   "Anthropic": 3,
+   "OpenAI": 2,
+   "G42": 1,
+   "Meta": 10,
+   "Google DeepMind": 9,
+   "Microsoft": 7,
+   "Amazon": 5,
+   "xAI": 8,
+   "NVIDIA": 4,
+   "Magic": 11,
+   "Naver": 6,
+   "Cohere": 12
+  },
+  "zero_areas": {
+   "Anthropic": [],
+   "OpenAI": [],
+   "G42": [
+    "4.4"
+   ],
+   "Meta": [
+    "4.4"
+   ],
+   "Google DeepMind": [],
+   "Microsoft": [],
+   "Amazon": [
+    "4.4"
+   ],
+   "xAI": [
+    "4.4"
+   ],
+   "NVIDIA": [
+    "4.3",
+    "4.4"
+   ],
+   "Magic": [],
+   "Naver": [],
+   "Cohere": [
+    "4.4"
+   ]
+  }
+ }
+}
